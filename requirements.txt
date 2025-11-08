@@ -1,0 +1,15 @@
+﻿Flask==2.2.5
+Flask-Login==0.6.2
+SQLAlchemy==1.4.49
+pandas
+openpyxl
+joblib
+scikit-learn
+numpy
+requests
+plotly
+streamlit
+tensorflow
+sqlalchemy-utils
+cryptography
+itsdangerous

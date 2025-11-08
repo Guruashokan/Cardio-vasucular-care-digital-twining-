@@ -1,0 +1,12 @@
+{
+  "Guru": {
+    "role": "admin",
+    "password_hashed": "$2b$12$9OoGy9yoTprzfQh0WlOApeNPtFz2tNut8L2EOqMmbWjqTVDz.yPTG"
+  },
+  "Nivash": {
+    "password_hashed": "$2b$12$6OYNe8AjUQLhxZILgn2vm.Fp85HrEttaagES2nvfq75yNTlrcBsjK",
+    "role": "patient",
+    "age": 20,
+    "sex": "Male"
+  }
+}
